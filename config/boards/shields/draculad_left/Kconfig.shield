@@ -1,0 +1,8 @@
+# Copyright (c) 2021 Mike "KemoNine" Crosson
+# SPDX-License-Identifier: MIT
+
+config SHIELD_DRACULAD_ARDUX_LEFT_BIG
+	def_bool $(shields_list_contains,draculad_ardux_left_big)
+    
+# config SHIELD_DRACULAD_ARDUX_LEFT
+# 	def_bool $(shields_list_contains,draculad_ardux_left)
